@@ -1,0 +1,10 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Host
+Host: https://www.visionelite-pro.fr
+
+# Sitemaps
+Sitemap: https://www.visionelite-pro.fr/sitemap.xml
